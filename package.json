@@ -1,0 +1,36 @@
+{
+  "name": "@iamponsiva/color-utils",
+  "version": "1.0.0",
+  "description": "Tiny utilities to convert and generate colors (hex <-> rgb, random color).",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [
+    "color",
+    "hex",
+    "rgb",
+    "utilities",
+    "converter",
+    "random-color"
+  ],
+  "author": "Ponsiva Pandian <hello.ponsiva@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/iamponsiva/color-utils.git"
+  },
+  "bugs": {
+    "url": "https://github.com/iamponsiva/color-utils/issues"
+  },
+  "homepage": "https://github.com/iamponsiva/color-utils#readme",
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}
